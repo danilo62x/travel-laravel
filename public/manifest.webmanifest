@@ -1,0 +1,14 @@
+{
+  "name": "Viagens — Voos, Hotéis & Pacotes",
+  "short_name": "Viagens",
+  "description": "Travel agency template — booking site (flights, hotels, packages) + agency admin — Laravel + Blade + Alpine + Tailwind.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#465fff",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
